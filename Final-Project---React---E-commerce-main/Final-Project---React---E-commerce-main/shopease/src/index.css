@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-ink font-body antialiased;
+}
+
+::selection {
+  @apply bg-brass/30;
+}
+
+:focus-visible {
+  outline: 2px solid #C08A3E;
+  outline-offset: 2px;
+}
+
+/* small custom scrollbar for a refined feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F5F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #C0AF8D;
+  border-radius: 999px;
+}
+
+.ledger-num {
+  font-family: 'Fraunces', serif;
+  font-variant-numeric: oldstyle-nums;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
