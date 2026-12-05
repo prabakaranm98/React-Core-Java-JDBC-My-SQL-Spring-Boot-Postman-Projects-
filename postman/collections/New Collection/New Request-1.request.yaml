@@ -1,0 +1,22 @@
+$kind: http-request
+name: New Request
+description: |-
+  StartFragment
+
+  ```
+  {
+    "productName": "Samsung Mobile",
+    "category": "Electronics",
+    "stock": 25,
+    "price": 45999
+  }
+
+   ```
+
+  EndFragment
+url: http://localhost:8080/api/products/1004
+method: DELETE
+body:
+  type: json
+  content: '{"productName":"Samsung Mobile","category":"Electronics","stock":25,"price":45999}'
+order: 2000
